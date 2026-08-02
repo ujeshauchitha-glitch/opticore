@@ -1,6 +1,6 @@
 # OptiCore
 
-**Making optical sensing adaptive — before AI.**
+**Making optical sensing adaptive before AI.**
 
 An adaptive optical compensation layer that sits between the camera and
 OpenCV/vision code, correcting glare, low light, and color-cast reflectance
