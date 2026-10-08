@@ -1,9 +1,10 @@
 // opencv/examples/webcam_demo.cpp
 //
-// NOT COMPILED IN THIS SESSION -- no OpenCV in this sandbox. Shows the
+// Compiles and links against OpenCV 5.0.0 (MSYS2 UCRT64). Shows the
 // intended usage: OptiCore as a drop-in stage between a camera and
-// whatever OpenCV pipeline follows. Build on a machine with OpenCV:
-//   g++ -std=c++17 `pkg-config --cflags --libs opencv4` \
+// whatever OpenCV pipeline follows. Build on a machine with OpenCV
+// (pkg-config name opencv4 or opencv5):
+//   g++ -std=c++17 `pkg-config --cflags --libs opencv5` \
 //       -I../../core/include -I../../algorithms/include -I../include \
 //       webcam_demo.cpp -o webcam_demo
 

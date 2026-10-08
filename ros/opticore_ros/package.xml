@@ -1,0 +1,30 @@
+<?xml version="1.0"?>
+<!--
+  NOT BUILT OR TESTED IN THIS SESSION -- no ROS2 installation in this
+  sandbox. Written against documented ROS2 (rclcpp, sensor_msgs, cv_bridge)
+  APIs but unverified. Build with colcon on a real ROS2 install before
+  trusting it -- see ros/opticore_ros/README.md.
+-->
+<package format="3">
+  <name>opticore_ros</name>
+  <version>0.1.0</version>
+  <description>
+    ROS2 node wrapping OptiCore's compensation pipeline: subscribes to a
+    raw camera topic, runs OpticalCalibration + LowLightEnhancement +
+    ReflectanceEstimation + GlareReduction + AdaptiveExposure, republishes
+    the corrected frame.
+  </description>
+  <maintainer email="you@example.com">your name</maintainer>
+  <license>TODO</license>
+
+  <buildtool_depend>ament_cmake</buildtool_depend>
+
+  <depend>rclcpp</depend>
+  <depend>sensor_msgs</depend>
+  <depend>cv_bridge</depend>
+  <depend>OpenCV</depend>
+
+  <export>
+    <build_type>ament_cmake</build_type>
+  </export>
+</package>

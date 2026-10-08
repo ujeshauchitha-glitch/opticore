@@ -3,13 +3,13 @@
 //
 // Roadmap: Year 2, Phase 15 — OpenCV bridge.
 //
-// NOT COMPILED OR TESTED IN THIS SESSION -- this sandbox has no OpenCV
-// installed (checked: no opencv4 via pkg-config, headers absent). Written
-// carefully against the documented cv::Mat memory layout, but treat it as
-// unverified until it's actually built against a real OpenCV install.
-// Verify on your machine with something like:
-//   g++ -std=c++17 `pkg-config --cflags --libs opencv4` -Icore/include \
+// VERIFIED against OpenCV 5.0.0 (MSYS2 UCRT64, g++ on Windows): numeric
+// round-trip preserves pixel values and the BGR<->RGB swap is correct
+// (opencv/tests/test_bridge_manual.cpp, colour-patch PNG checked by eye).
+// Build with, e.g.:
+//   g++ -std=c++17 `pkg-config --cflags --libs opencv5` -Icore/include \
 //       -Iopencv/include your_test.cpp -o test_bridge
+// (use opencv4 on distros that still ship 4.x, e.g. Fedora.)
 //
 // Design: OptiCore's core deliberately has zero OpenCV dependency (see
 // core/include/opticore/image.hpp). This header is the ONLY place that

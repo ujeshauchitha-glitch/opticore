@@ -148,10 +148,11 @@ the frame further downstream.
 
 ## Update — OpenCV bridge (Phase 15) + full pipeline check
 
-Bridge code (BGR<->RGB conversion) written but NOT compiled/tested --
-no OpenCV in this sandbox. Verify on your machine before trusting it,
-especially the channel-order swap (get BGR/RGB backwards and everything
-downstream still runs, just silently on the wrong channel).
+Bridge code (BGR<->RGB conversion) was written without OpenCV available.
+**Now verified** against OpenCV 5.0.0 (MSYS2 UCRT64, Windows):
+`opencv/tests/test_bridge_manual.cpp` passes the numeric round-trip, and
+its colour-patch PNG shows red/green/blue left to right, so the
+channel-order swap is correct. `webcam_demo.cpp` compiles and links.
 
 Ran all 5 algorithm stages combined (calibration, low-light enhancement,
 reflectance, glare reduction, adaptive exposure) on real photos for the

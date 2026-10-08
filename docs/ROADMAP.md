@@ -25,8 +25,8 @@ not part of this sprint.
 
 | # | Phase | Status |
 |---|---|---|
-| 1 | Literature survey — illumination & reflectance estimation | ⬜ |
-| 2 | Literature survey — low-light enhancement & glare removal | ⬜ |
+| 1 | Literature survey — illumination & reflectance estimation | ✅ (`docs/LITERATURE_SURVEY.md`) |
+| 2 | Literature survey — low-light enhancement & glare removal | ✅ (`docs/LITERATURE_SURVEY.md`) |
 | 3 | Define requirements & success metrics (latency budget, target platforms) | ✅ (platform TBD, pending Month 1 real-image validation — see docs/REQUIREMENTS.md) |
 | 4 | SDK architecture — module boundaries & stage interface | ✅ |
 | 5 | SDK architecture — public API surface (`Compensator`, `Image`) | ✅ |
@@ -44,10 +44,10 @@ not part of this sprint.
 | 12 | Spectral Normalization module | ✅ |
 | 13 | Glare Reduction module | ✅ |
 | 14 | Low-Light Enhancement module | ✅ (v1, modest — see requirements doc) |
-| 15 | OpenCV bridge — `cv::Mat` ↔ `opticore::Image` conversion layer | ✅ written, ⚠️ unverified — no OpenCV in this sandbox, must build/test on a real machine |
-| 16 | OpenCV pipeline integration examples | ⬜ |
-| 17 | ROS node packaging | ⬜ |
-| 18 | ROS message/topic integration | ⬜ |
+| 15 | OpenCV bridge — `cv::Mat` ↔ `opticore::Image` conversion layer | ✅ verified (OpenCV 5.0.0, round-trip + RGB/BGR order checked) |
+| 16 | OpenCV pipeline integration examples | ✅ (`opencv/examples/webcam_demo.cpp`) |
+| 17 | ROS node packaging | ✅ written, ⚠️ unverified — no ROS2 in this sandbox |
+| 18 | ROS message/topic integration | ✅ (topics + tuning params configurable via launch file, same caveat as 17) |
 | 19 | Physical robot test rig setup | ⬜ |
 | 20 | Real robotics demo validation & Year 2 review | ⬜ |
 
